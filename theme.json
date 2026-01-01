@@ -1,14 +1,14 @@
 {
   "id": "matugen-zen-watcher",
-  "homepage": "https://github.com/yourusername/matugen-zen-watcher",
+  "homepage": "https://github.com/cicklolwut/matugen-zen-watcher",
   "author": "cinna",
   "name": "Matugen Zen Watcher",
   "description": "Auto-reloads Zen Browser colors when matugen updates the stylesheet",
   "version": "1.0.0",
   "createdAt": "2025-01-01",
   "updatedAt": "2025-01-01",
-  "js": "https://raw.githubusercontent.com/yourusername/matugen-zen-watcher/main/matugenWatcher.js",
-  "readme": "https://raw.githubusercontent.com/yourusername/matugen-zen-watcher/main/readme.md",
+  "js": "https://raw.githubusercontent.com/cicklolwut/matugen-zen-watcher/main/matugenWatcher.js",
+  "readme": "https://raw.githubusercontent.com/cicklolwut/matugen-zen-watcher/main/readme.md",
   "tags": [
     "utility",
     "matugen",
